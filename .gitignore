@@ -4,6 +4,9 @@
 # next
 /.next
 /out
+/logs
+/temp
+/test-results
 
 # production
 /build
@@ -17,6 +20,11 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+*.err.log
+ui-redesign-start.log
+email-twin-dev.log
+email-twin-start.log
+gmail-live-start.log
 
 # local env files
 .env*.local
@@ -33,3 +41,11 @@ gmail_setup.txt
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# latex
+submission/*.aux
+submission/*.fdb_latexmk
+submission/*.fls
+submission/*.log
+submission/*.out
+submission/*.synctex.gz

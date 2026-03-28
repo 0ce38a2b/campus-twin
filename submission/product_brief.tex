@@ -1,0 +1,113 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=0.85in]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{parskip}
+\usepackage{enumitem}
+\usepackage{pagecolor}
+\usepackage[scaled=0.96]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+
+\definecolor{ctcream}{HTML}{F6F1E6}
+\definecolor{ctyellow}{HTML}{FFD400}
+\definecolor{ctblack}{HTML}{0F0F0F}
+\definecolor{ctgray}{HTML}{5B5B5B}
+
+\pagecolor{ctcream}
+\color{ctblack}
+\setlist[itemize]{leftmargin=1.2em,itemsep=0.35em,topsep=0.35em}
+
+\newcommand{\eyebrow}[1]{%
+  \noindent\fcolorbox{ctblack}{ctyellow}{\hspace{0.45em}\textbf{\small #1}\hspace{0.45em}}%
+}
+
+\newcommand{\sectionlabel}[1]{%
+  \vspace{0.9em}\noindent{\large\textbf{#1}}\par\vspace{0.25em}%
+}
+
+\begin{document}
+
+\eyebrow{CAMPUS TWIN}
+
+\vspace{1.2em}
+
+{\fontsize{30}{32}\selectfont\textbf{Campus Twin}\par}
+\vspace{0.35em}
+{\Large\textbf{This is a campus digital twin.}\par}
+
+\vspace{0.7em}
+
+\begin{minipage}{0.9\linewidth}
+Campus Twin learns who a student is through conversation, builds a working twin, then lets that twin decide who matters next and prepare the first outreach step. Instead of waiting for the user to name a target, it turns campus connection from hesitation into action.
+\end{minipage}
+
+\sectionlabel{Why it matters}
+Students know outreach matters. They still avoid it. The friction is not writing one email. It is deciding who is worth contacting, why now, and how to start without sounding generic. Campus Twin reduces that friction.
+
+\sectionlabel{What it does now}
+\begin{itemize}
+  \item Build the twin through conversation
+  \item Recommend who to reach out to next
+  \item Generate outreach email
+  \item Create Gmail draft
+\end{itemize}
+
+\noindent\textbf{Current MVP already works through Gmail draft creation.}
+
+\vspace{0.45em}
+\begin{center}
+\includegraphics[width=0.58\linewidth]{assets/home.png}
+\end{center}
+
+\vspace{0.25em}
+{\small\color{ctgray}Home. A clear entry into the two core actions: Build and Reach.}
+
+\newpage
+
+\eyebrow{PRODUCT FLOW}
+
+\vspace{0.65em}
+\noindent
+\begin{minipage}[t]{0.485\linewidth}
+\textbf{Build}\par
+\small The twin learns goals, tone, and social intent through chat.\par
+\vspace{0.35em}
+\includegraphics[width=\linewidth,height=0.42\textheight,keepaspectratio]{assets/build.png}
+
+\vspace{0.2em}
+{\small\color{ctgray}\textbf{Build.} Chat becomes a working twin profile.}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\textbf{Reach}\par
+\small The twin chooses the next meaningful contact and turns that connection into a concrete move.\par
+\vspace{0.35em}
+\includegraphics[width=\linewidth,height=0.42\textheight,keepaspectratio]{assets/reach.png}
+
+\vspace{0.2em}
+{\small\color{ctgray}\textbf{Reach.} One recommendation stream, one clear next step.}
+\end{minipage}
+
+\newpage
+
+\eyebrow{ACTION LAYER}
+
+\sectionlabel{Gmail action}
+Draft creation is part of the live workflow, not a separate demo stub.
+
+\vspace{0.45em}
+\begin{center}
+\includegraphics[width=0.82\linewidth]{assets/gmail-panel.png}
+\end{center}
+
+\sectionlabel{Why it feels different}
+This is not a generic chatbot and not a generic email helper. It learns how to act like you first, then takes the first connection step for you.
+
+\vspace{1.0em}
+{\Large\textbf{Campus Twin turns campus connection into action.}\par}
+
+\vspace{0.45em}
+{\small\color{ctgray}Next: richer campus scenarios, follow-up, reply support, and more autonomous outreach.}
+
+\end{document}
