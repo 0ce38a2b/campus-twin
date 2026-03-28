@@ -1,0 +1,11 @@
+{
+    "configured":  false,
+    "connected":  false,
+    "mode":  "blocked",
+    "missingEnv":  [
+                       "GOOGLE_CLIENT_ID",
+                       "GOOGLE_CLIENT_SECRET",
+                       "GOOGLE_REDIRECT_URI"
+                   ],
+    "note":  "Google OAuth credentials are missing, so Gmail is currently in simulation mode."
+}

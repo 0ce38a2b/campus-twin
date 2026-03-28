@@ -1,0 +1,30 @@
+{
+  "statusMode": "oauth_ready",
+  "configured": true,
+  "connected": false,
+  "redirectUri": "http://localhost:3000/api/auth/google/callback",
+  "gmailMode": "draft-first",
+  "accountEmail": null,
+  "authUrlReady": true,
+  "hasStateCookie": true,
+  "callbackStatus": 307,
+  "callbackLocation": "http://localhost:3000/gmail?status=oauth-failed&step=token_exchange&reason=invalid_grant",
+  "buildMeta": {
+    "provider": "minimax",
+    "label": "MiniMax Token Plan",
+    "mode": "remote",
+    "model": "MiniMax-M2.7",
+    "generatedAt": "2026-03-28T06:28:08.811Z"
+  },
+  "connectionsMeta": {
+    "provider": "minimax",
+    "label": "MiniMax Token Plan",
+    "mode": "remote",
+    "model": "MiniMax-M2.7",
+    "generatedAt": "2026-03-28T06:29:07.916Z"
+  },
+  "firstRecommendation": "Alina Park",
+  "draftStatus": "simulation",
+  "draftNote": "Google OAuth is configured, but no Gmail refresh token is connected yet. Complete browser authorization first, then create the draft again.",
+  "effectiveTo": "alina.park@example.com"
+}

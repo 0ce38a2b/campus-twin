@@ -1,0 +1,11 @@
+{
+  "buildMeta": {
+    "alignmentScore": 0,
+    "messages": 5
+  },
+  "recommendationCount": 3,
+  "gmailStatus": {
+    "connected": false,
+    "mode": "oauth_ready"
+  }
+}

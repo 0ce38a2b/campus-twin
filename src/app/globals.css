@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --background: #f6f1e6;
+  --foreground: #0f0f0f;
+  --surface: #fffdf8;
+  --surface-strong: #ffffff;
+  --line: rgba(15, 15, 15, 0.18);
+  --yellow: #ffd400;
+  --gray: #d9d2c4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-heading), sans-serif;
+}
+
+body::before {
+  content: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+::selection {
+  background: rgba(255, 212, 0, 0.7);
+  color: #0f0f0f;
+}

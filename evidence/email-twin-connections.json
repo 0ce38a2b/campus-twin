@@ -1,0 +1,65 @@
+{
+    "headline":  "Three warm openings worth activating now",
+    "poolLabel":  "Student Builder a?? AI Products \u0026 Hackathons",
+    "recommendations":  [
+                            {
+                                "personName":  "Alina Park",
+                                "personEmail":  "alina.park@example.com",
+                                "personContext":  "Product Lead at Atlas Health. You met at a hackathon, had a real conversation, and she explicitly invited follow-up when your direction sharpened. She thinks clearly about translating rough ideas into narratives users actually believe in.",
+                                "reasonToConnect":  "She does exactly the translation work you\u0027re building towarda??turning early-stage ideas into something credible. She reads well between the lines of what someone is actually trying to build.",
+                                "whyNow":  "You said you\u0027re actively building, not just exploring. If you have even a rough sense of what you\u0027re making and who it\u0027s for, that\u0027s the kind of signal she can work with.",
+                                "openingAngle":  "Specific project update, framed as genuine curiosity rather than a pitch. Show her a concrete thing you\u0027ve built or decided, and ask what she thinks is missing from your thinking.",
+                                "expectedValue":  "Product framing, user narrative shaping, honest read on whether your idea lands. Maybe a longer-term mentor in product storytelling.",
+                                "draftEmail":  {
+                                                   "subject":  "A sharper direction a?? would value your read",
+                                                   "body":  "Hey Alina,\n\nRemember that conversation at the hackathon? You\u0027ve stuck in my head since you said something like the hardest part isn\u0027t the ideaa??it\u0027s knowing which version of the idea to fight for first.\n\nI\u0027ve been building toward something in the AI product space, and after a few iterations, I think I finally have a direction worth stress-testing. Not polished enough to pitch, but concrete enough to get a real reaction.\n\nI\u0027d love a 20-minute call to show you what I\u0027ve got and hear what you\u0027re seeing in the product space right now. No agenda beyond genuine feedback.\n\nLet me know if any of that sounds useful.\n\n[Your name]",
+                                                   "softerVersion":  "Hey Alina,\n\nWe talked at the hackathon and you mentioned you\u0027d rather hear about projects once they had a clearer direction. I\u0027m getting therea??would love to send you a quick update and see if it\u0027s worth chatting further.\n\nNo pressure if the timing isn\u0027t right.\n\n[Your name]",
+                                                   "bolderVersion":  "Hey Alina,\n\nQuick context: I built something in the AI space that I think actually works, but I know the story is weak. You called that out clearly at the hackathon, which is why I\u0027m coming to you first.\n\nWilling to trade 30 minutes of your time for a real look at what I\u0027ve made. Want to see it?\n\n[Your name]"
+                                               },
+                                "followUpSuggestion":  "After the call, send a short note with the one or two things she said that shifted your thinking. She\u0027ll remember that.",
+                                "source":  "Demo relationship pool"
+                            },
+                            {
+                                "personName":  "Professor Daniel Chen",
+                                "personEmail":  "daniel.chen@example.com",
+                                "personContext":  "AI Systems professor who advises applied projects and knows alumni in startups and research labs. Respects clear thinking and concise asks. Warm outreach works better than hype.",
+                                "reasonToConnect":  "He sits at the intersection you care abouta??research-to-application. He also has a network of people who made that jump. Good mentor energy if you approach with something specific.",
+                                "whyNow":  "You\u0027re building AI products and looking for researchers to collaborate with. He can point you toward the right people and also sanity-check your technical direction.",
+                                "openingAngle":  "Lead with what you\u0027re building and what you need help thinking through. A crisp question is better than a long introduction.",
+                                "expectedValue":  "Mentorship, research collaboration leads, alumni network access, technical credibility check.",
+                                "draftEmail":  {
+                                                   "subject":  "Building an AI product a?? would value your perspective",
+                                                   "body":  "Hi Professor Chen,\n\nI\u0027ve been working on an AI product project and your name came up as someone who thinks carefully about the research-to-application gap, which is exactly where I\u0027m trying to operate.\n\nI\u0027m at the stage where I need to make some decisions about architecture and scope, and I\u0027d benefit from someone who can think at that level. Not looking for hand-holdinga??just a conversation that might sharpen how I\u0027m thinking about the problem.\n\nI\u0027d love to know if you\u0027d be open to a short meeting or call. Happy to come to your office with a one-pager on what I\u0027m building.\n\nBest,\n[Your name]",
+                                                   "softerVersion":  "Hi Professor Chen,\n\nI\u0027ve been following your work on applied AI systems and I\u0027m currently building a product in this space. I\u0027d really value your perspective if you have time.\n\nI know you get a lot of these messages, so I want to make it easy: I\u0027m working on [brief one-line description]. Happy to send a short writeup if that helps before we meet.\n\n[Your name]",
+                                                   "bolderVersion":  "Professor Chen,\n\nI know your time is scarce, so I\u0027ll be direct: I\u0027m building an AI product and I\u0027m at a decision point where I\u0027d benefit from someone who understands both the technical and applied sides.\n\nI can be in your office in 20 minutes with a clear one-pager. Would you make 30 minutes?\n\n[Your name]"
+                                               },
+                                "followUpSuggestion":  "After meeting, stay in touch with occasional project updates. He responds to people who ship and report back.",
+                                "source":  "Demo relationship pool"
+                            },
+                            {
+                                "personName":  "Maya Torres",
+                                "personEmail":  "maya.torres@example.com",
+                                "personContext":  "Runs founder dinners and knows operators who bridge product, growth, and partnerships. You met at a student founder mixer and she told you to reach out when you had a clearer project narrative.",
+                                "reasonToConnect":  "She has access to the operator network you wanta??people who connect ideas to users. And she already gave you an opening.",
+                                "whyNow":  "If you\u0027ve developed a clearer project narrative since that mixer, this is the exact moment she invited you to use.",
+                                "openingAngle":  "Reference the mixer directly, give a one-sentence version of what you\u0027re building, and ask if she knows anyone in her network working on similar problems or who thinks about AI products from an operator angle.",
+                                "expectedValue":  "Warm intros to operators, visibility in founder community, potential collaboration leads.",
+                                "draftEmail":  {
+                                                   "subject":  "From the mixer a?? a clearer direction",
+                                                   "body":  "Hi Maya,\n\nYou said to reach out once I had a clearer project narrative. I think I\u0027m therea??or at least closer than I was at the mixer.\n\nQuick version: I\u0027m building [brief one-liner on your AI product]. Still early, but the direction is sharper now.\n\nI\u0027m curious if you know anyone in your network who thinks about AI products from an operator\u0027s anglea??someone who cares about the bridge between interesting tech and real users. Happy to share more if you think there\u0027s a fit.\n\nThanks for the open door.\n\n[Your name]",
+                                                   "softerVersion":  "Hi Maya,\n\nYou told me at the founder mixer to come back once I had a clearer direction. I still don\u0027t have a deck, but I have a stronger sense of what I\u0027m building and why.\n\nWanted to check in and see if it makes sense to grab coffee sometime. No agendaa??just wanted to stay connected.\n\n[Your name]",
+                                                   "bolderVersion":  "Maya,\n\nRemember you said to hit you up when my project narrative was clearer? It is. Want the one-liner?\n\n[Your AI product one-liner]\n\nLooking for people who think about this from the user side, not just the tech side. Got anyone?\n\n[Your name]"
+                                               },
+                                "followUpSuggestion":  "If she responds with names, follow up with a thank-you and a brief note on what made those connections useful. She\u0027ll think of you again.",
+                                "source":  "Demo relationship pool"
+                            }
+                        ],
+    "candidateCount":  6,
+    "meta":  {
+                 "provider":  "minimax",
+                 "label":  "MiniMax Token Plan",
+                 "mode":  "remote",
+                 "model":  "MiniMax-M2.7",
+                 "generatedAt":  "2026-03-28T05:20:15.275Z"
+             }
+}

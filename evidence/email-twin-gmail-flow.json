@@ -1,0 +1,21 @@
+{
+  "buildMeta": {
+    "provider": "minimax",
+    "label": "MiniMax Token Plan",
+    "mode": "remote",
+    "model": "MiniMax-M2.7",
+    "generatedAt": "2026-03-28T06:19:03.708Z"
+  },
+  "connectionsMeta": {
+    "provider": "minimax",
+    "label": "MiniMax Token Plan",
+    "mode": "remote",
+    "model": "MiniMax-M2.7",
+    "generatedAt": "2026-03-28T06:20:01.162Z"
+  },
+  "firstRecommendation": "Alina Park",
+  "firstSubject": "Quick question on direction (you said to check in)",
+  "draftStatus": "simulation",
+  "draftNote": "Gmail OAuth is not fully configured, so this run returned a draft simulation instead of a real Gmail draft.",
+  "effectiveTo": "alina.park@example.com"
+}

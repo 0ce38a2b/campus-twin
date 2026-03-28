@@ -1,0 +1,12 @@
+{
+  "statusMode": "oauth_ready",
+  "configured": true,
+  "connected": false,
+  "redirectUri": "http://localhost:3000/api/auth/google/callback",
+  "gmailMode": "draft-first",
+  "hasTestRecipient": true,
+  "authUrlReady": true,
+  "hasStateCookie": true,
+  "callbackStatus": 307,
+  "callbackLocation": "http://localhost:3000/gmail?status=oauth-failed&step=token_exchange&reason=network_error"
+}

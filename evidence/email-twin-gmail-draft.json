@@ -1,0 +1,14 @@
+{
+    "status":  "simulation",
+    "note":  "Gmail OAuth is not fully configured, so this run returned a draft simulation instead of a real Gmail draft.",
+    "draftPreview":  {
+                         "to":  "alina.park@example.com",
+                         "subject":  "A sharper direction a?? would value your read",
+                         "body":  "Hey Alina,\n\nRemember that conversation at the hackathon? You\u0027ve stuck in my head since you said something like the hardest part isn\u0027t the ideaa??it\u0027s knowing which version of the idea to fight for first.\n\nI\u0027ve been building toward something in the AI product space, and after a few iterations, I think I finally have a direction worth stress-testing. Not polished enough to pitch, but concrete enough to get a real reaction.\n\nI\u0027d love a 20-minute call to show you what I\u0027ve got and hear what you\u0027re seeing in the product space right now. No agenda beyond genuine feedback.\n\nLet me know if any of that sounds useful.\n\n[Your name]"
+                     },
+    "missingEnv":  [
+                       "GOOGLE_CLIENT_ID",
+                       "GOOGLE_CLIENT_SECRET",
+                       "GOOGLE_REDIRECT_URI"
+                   ]
+}

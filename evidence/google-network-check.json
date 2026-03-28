@@ -1,0 +1,14 @@
+[
+  {
+    "target": "oauth2.googleapis.com/token",
+    "ok": true,
+    "status": 401,
+    "sample": "{\n  \"error\": \"invalid_client\",\n  \"error_description\": \"The OAuth client was not found.\"\n}"
+  },
+  {
+    "target": "gmail.googleapis.com/gmail/v1/users/me/profile",
+    "ok": true,
+    "status": 401,
+    "sample": "{\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"Request had invalid authentication credentials. Expected OAuth 2 access "
+  }
+]

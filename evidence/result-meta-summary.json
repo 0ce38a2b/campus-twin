@@ -1,0 +1,17 @@
+{
+  "provider": "minimax",
+  "mode": "remote",
+  "model": "MiniMax-M2.7",
+  "fallbackReason": null,
+  "agencyScore": 25,
+  "summary": "You're responding to a digital trigger, not authoring an intention. The message is an empty vessel—'are you awake' asks for nothing and commits to nothing. This is impulse wearing curiosity's clothes.",
+  "loudestGhost": {
+    "name": "The Story Trigger",
+    "description": "Seeing their content activated old neural pathways. The urge to reach out is a reflex loop, not a choice—your brain is trying to restore a closed circuit."
+  },
+  "actionGate": {
+    "recommendation": "pause",
+    "title": "Sit with it 24 hours",
+    "explanation": "Write down what you actually want from this—not what you feel, but what outcome you're pursuing. If you can't articulate a real message (not 'hey'), wait until tomorrow. Impulses that disappear by morning are ghosts, not intentions."
+  }
+}
